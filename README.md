@@ -70,28 +70,28 @@ The global observability and internal developer platform (IDP) market is estimat
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Grafana](https://github.com/grafana/grafana)** <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Grafana](https://github.com/grafana/grafana)** <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source observability & data visualization platform** (AGPLv3) with an extensible **plugin and app framework** for building custom dashboards, data sources, and embedded operational apps. **Best for**: teams wanting a battle-tested visualization and app ecosystem across Prometheus, Loki, Tempo, and 100+ data sources.
 
-- **[ToolJet](https://github.com/ToolJet/ToolJet)** <a href="https://github.com/ToolJet/ToolJet/stargazers"><img src="https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ToolJet](https://github.com/ToolJet/ToolJet)** <a href="https://github.com/ToolJet/ToolJet/stargazers"><img src="https://img.shields.io/github/stars/ToolJet/ToolJet?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source low-code internal tool builder** (AGPLv3) with drag-and-drop UI, JavaScript/Python workflows, and 50+ native database/API connectors. **Best for**: engineering teams building custom internal operational dashboards and admin panels self-hosted.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source internal application platform** (Apache 2.0) for building admin panels, CRUD apps, and operational workflows with Git sync and RBAC. **Best for**: teams wanting an Apache-2.0 self-hosted alternative to Retool.
 
-- **[Langfuse](https://github.com/langfuse/langfuse)** <a href="https://github.com/langfuse/langfuse/stargazers"><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Langfuse](https://github.com/langfuse/langfuse)** <a href="https://github.com/langfuse/langfuse/stargazers"><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source LLM engineering platform** (MIT)—tracing, prompt management, evaluations, and analytics dashboards, with an optional AI Gateway. **OpenTelemetry native** with a **ClickHouse backend** for querying millions of traces in milliseconds. **Best for**: teams building LLM applications wanting open-source tracing, evals, and prompt management with full self-hosting.
 
-- **[Backstage](https://github.com/backstage/backstage)** <a href="https://github.com/backstage/backstage/stargazers"><img src="https://img.shields.io/github/stars/backstage/backstage?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Backstage](https://github.com/backstage/backstage)** <a href="https://github.com/backstage/backstage/stargazers"><img src="https://img.shields.io/github/stars/backstage/backstage?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source developer portal framework** (Apache 2.0) with a **Software Catalog** modeling entities, kinds, relations, specs, types, and annotations. **Plugin architecture**: extensive auth and catalog backend modules; Plugin Marketplace for discovery. **Best for**: platform teams wanting a modular, extensible developer portal with a large open-source plugin ecosystem—accepting more DIY than Port or Cortex.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SigNoz](https://github.com/SigNoz/signoz)** <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source OpenTelemetry-native APM & observability platform** (MIT/Enterprise) powered by ClickHouse, unifying logs, traces, metrics, and exceptions in a single UI. **Best for**: teams seeking an open-source Datadog/New Relic alternative built natively on OpenTelemetry.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Cloud-native, Rust-based observability platform** (Apache 2.0) for logs, metrics, traces, RUM, and dashboards with low storage footprint and SQL/PromQL support. **Best for**: teams wanting high-efficiency, low-cost self-hosted observability.
 
-- **[Traceway](https://github.com/tracewayapp/traceway)** <a href="https://github.com/tracewayapp/traceway/stargazers"><img src="https://img.shields.io/github/stars/tracewayapp/traceway?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Traceway](https://github.com/tracewayapp/traceway)** <a href="https://github.com/tracewayapp/traceway/stargazers"><img src="https://img.shields.io/github/stars/tracewayapp/traceway?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source observability platform** (MIT—no enterprise edition, no feature held back) combining **logs, traces, metrics, RUM with session replay, exceptions, AI tracing, and on-call paging** in one place. **Agent skills, CLI, MCP**: your agent debugs production. **Best for**: teams wanting an open-source observability platform with app-like investigation capabilities and no feature gating.
 
 
